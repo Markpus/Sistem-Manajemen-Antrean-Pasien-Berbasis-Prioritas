@@ -1,0 +1,1005 @@
+1002|Siti Aminah|27|1|Flu dan Batuk Ringan
+1003|Budi Santoso|51|2|Demam Tinggi 39.5 C
+1004|Dewi Lestari|34|1|Kontrol Luka Jahitan
+1005|Rizky Pratama|19|2|Patah Tulang Tertutup
+1007|Hendra Wijaya|43|1|Alergi Kulit Ringan
+1008|Nurul Hidayah|29|2|Nyeri Perut Akut
+1009|Dimas Saputra|38|1|Sakit Kepala Ringan
+1011|Agus Setiawan|55|2|Hipertensi & Pusing Berat
+1012|Maya Sari|22|1|Pemeriksaan Tekanan Darah
+1013|Fajar Nugroho|46|3|Pendarahan Hebat
+1014|Intan Permata|31|1|Flu dan Batuk Ringan
+1015|Yusuf Hakim|60|2|Dehidrasi Sedang
+1016|Nadia Kusuma|25|1|Sakit Tenggorokan
+1017|Eko Prabowo|78|3|Penurunan Kesadaran
+1018|Wulan Dari|41|2|Demam Tinggi 39.5 C
+1019|Irfan Maulana|33|1|Nyeri Otot Ringan
+1020|Fitri Handayani|49|2|Asma Kambuh Sedang
+1021|Arif Rahman|58|3|Nyeri Dada Kiri Menjalar
+1022|Ratna Dewi|24|1|Alergi Kulit Ringan
+1023|Bayu Purnama|36|2|Luka Robek Dalam
+1024|Anisa Rahma|17|1|Flu dan Batuk Ringan
+1025|Taufik Hidayat|69|3|Sesak Napas Akut
+1026|Laila Sari|44|1|Kontrol Luka Jahitan
+1027|Galih Pratama|52|2|Hipertensi & Pusing Berat
+1028|Citra Kirana|28|1|Sakit Kepala Ringan
+1029|Reza Pahlevi|63|3|Gejala Stroke Mendadak
+1030|Dian Permatasari|39|2|Nyeri Perut Akut
+1031|Bagus Sanjaya|21|1|Pemeriksaan Tekanan Darah
+1032|Ayu Lestari|47|2|Demam Tinggi 39.5 C
+1033|Cahyo Utomo|74|3|Penurunan Kesadaran
+1034|Dina Mariana|30|1|Flu dan Batuk Ringan
+1035|Endang Susilowati|61|2|Dehidrasi Sedang
+1036|Farhan Kamil|26|1|Alergi Kulit Ringan
+1037|Gita Savitri|35|3|Pendarahan Hebat
+1038|Haris Munandar|50|2|Patah Tulang Tertutup
+1039|Indra Lesmana|42|1|Sakit Kepala Ringan
+1040|Joko Susilo|66|3|Nyeri Dada Kiri Menjalar
+1041|Kurnia Sandi|23|1|Kontrol Luka Jahitan
+1042|Lina Marlina|54|2|Hipertensi & Pusing Berat
+1043|Miftahudin|37|1|Flu dan Batuk Ringan
+1044|Novita Sari|48|2|Muntah Hebat
+1045|Oki Setiawan|81|3|Sesak Napas Akut
+1046|Panji Trihatmodjo|32|1|Nyeri Otot Ringan
+1047|Qori Sandioriva|29|2|Demam Tinggi 39.5 C
+1048|Rendi Pangalila|45|1|Pemeriksaan Tekanan Darah
+1049|Slamet Riyadi|70|3|Gejala Stroke Mendadak
+1050|Tariq Aziz|40|1|Sakit Tenggorokan
+1051|Umar Bakri|65|2|Hipertensi & Pusing Berat
+1052|Vina Panduwinata|27|1|Flu dan Batuk Ringan
+1053|Wawan Setiawan|53|3|Nyeri Dada Kiri Menjalar
+1054|Yuniarti|34|1|Alergi Kulit Ringan
+1055|Zainal Abidin|59|2|Nyeri Perut Akut
+1056|Lukman Hakim|20|1|Kontrol Luka Jahitan
+1057|Kartika Putri|76|3|Penurunan Kesadaran
+1058|Wahyu Hidayat|44|2|Demam Tinggi 39.5 C
+1059|Utami Ningsih|31|1|Sakit Kepala Ringan
+1060|Gilang Ramadhan|28|3|Pendarahan Hebat
+1061|Indah Permata|49|2|Dehidrasi Sedang
+1062|Nugroho Susanto|37|1|Pemeriksaan Tekanan Darah
+1063|Maya Rahmawati|62|3|Sesak Napas Akut
+1064|Joko Purnama|41|1|Flu dan Batuk Ringan
+1065|Siti Zulkarnain|56|2|Asma Kambuh Sedang
+1066|Ahmad Wibowo|25|1|Nyeri Otot Ringan
+1067|Budi Hartono|71|3|Gejala Stroke Mendadak
+1068|Citra Handayani|33|2|Luka Robek Dalam
+1069|Dewi Mulyani|46|1|Alergi Kulit Ringan
+1070|Eko Sulistyo|57|2|Hipertensi & Pusing Berat
+1071|Fitri Wahyuni|22|1|Sakit Kepala Ringan
+1072|Hendra Gunawan|68|3|Nyeri Dada Kiri Menjalar
+1073|Rizky Subagio|35|1|Kontrol Luka Jahitan
+1074|Putri Aminah|48|2|Demam Tinggi 39.5 C
+1075|Dimas Fauzi|18|1|Flu dan Batuk Ringan
+1076|Nurul Sari|75|3|Sesak Napas Akut
+1077|Agus Kurniawan|43|2|Patah Tulang Tertutup
+1078|Rina Prabowo|29|1|Pemeriksaan Tekanan Darah
+1079|Fajar Utama|51|2|Nyeri Perut Akut
+1080|Intan Kusuma|39|1|Sakit Tenggorokan
+1081|Yusuf Setiawan|63|3|Penurunan Kesadaran
+1082|Nadia Hidayat|26|1|Alergi Kulit Ringan
+1083|Wulan Lestari|54|2|Dehidrasi Sedang
+1084|Irfan Pratama|32|1|Flu dan Batuk Ringan
+1085|Arif Saputra|67|3|Gejala Stroke Mendadak
+1086|Ratna Ningsih|45|2|Hipertensi & Pusing Berat
+1087|Bayu Wijaya|24|1|Kontrol Luka Jahitan
+1088|Anisa Kartika|38|1|Sakit Kepala Ringan
+1089|Taufik Nugroho|60|3|Nyeri Dada Kiri Menjalar
+1090|Laila Rahma|47|2|Demam Tinggi 39.5 C
+1091|Galih Santoso|21|1|Nyeri Otot Ringan
+1092|Reza Hakim|52|2|Muntah Hebat
+1093|Dian Maharani|79|3|Sesak Napas Akut
+1094|Bagus Maulana|36|1|Flu dan Batuk Ringan
+1095|Ayu Handayani|42|2|Asma Kambuh Sedang
+1096|Cahyo Prabowo|27|1|Pemeriksaan Tekanan Darah
+1097|Dina Permata|64|3|Pendarahan Hebat
+1098|Farhan Susanto|30|1|Alergi Kulit Ringan
+1099|Gita Rahmawati|50|2|Nyeri Perut Akut
+1100|Haris Purnama|33|1|Sakit Kepala Ringan
+1101|Indra Wibowo|73|3|Gejala Stroke Mendadak
+1102|Joko Hartono|41|1|Kontrol Luka Jahitan
+1103|Kurnia Mulyani|55|2|Hipertensi & Pusing Berat
+1104|Lina Sulistyo|23|1|Flu dan Batuk Ringan
+1105|Novita Wahyuni|46|2|Demam Tinggi 39.5 C
+1106|Oki Gunawan|61|3|Nyeri Dada Kiri Menjalar
+1107|Panji Subagio|29|1|Sakit Tenggorokan
+1108|Rendi Zulkarnain|37|2|Luka Robek Dalam
+1109|Slamet Fauzi|68|3|Sesak Napas Akut
+1110|Tariq Sari|25|1|Alergi Kulit Ringan
+1111|Umar Kurniawan|58|2|Dehidrasi Sedang
+1112|Vina Lestari|34|1|Pemeriksaan Tekanan Darah
+1113|Wawan Pratama|49|3|Penurunan Kesadaran
+1114|Zainal Saputra|44|1|Sakit Kepala Ringan
+1115|Lukman Ningsih|53|2|Patah Tulang Tertutup
+1116|Kartika Wijaya|19|1|Flu dan Batuk Ringan
+1117|Wahyu Kartika|70|3|Nyeri Dada Kiri Menjalar
+1118|Utami Nugroho|38|2|Nyeri Perut Akut
+1119|Gilang Rahma|26|1|Kontrol Luka Jahitan
+1120|Indah Santoso|62|2|Hipertensi & Pusing Berat
+1121|Nugroho Hakim|31|1|Nyeri Otot Ringan
+1122|Maya Maharani|77|3|Gejala Stroke Mendadak
+1123|Siti Maulana|43|2|Demam Tinggi 39.5 C
+1124|Ahmad Handayani|28|1|Flu dan Batuk Ringan
+1125|Budi Prabowo|51|2|Asma Kambuh Sedang
+1126|Citra Permata|65|3|Sesak Napas Akut
+1127|Dewi Susanto|35|1|Alergi Kulit Ringan
+1128|Eko Rahmawati|47|2|Muntah Hebat
+1129|Fitri Purnama|22|1|Sakit Kepala Ringan
+1130|Hendra Wibowo|59|3|Pendarahan Hebat
+1131|Rizky Hartono|40|1|Pemeriksaan Tekanan Darah
+1132|Putri Mulyani|54|2|Dehidrasi Sedang
+1133|Dimas Sulistyo|27|1|Flu dan Batuk Ringan
+1134|Nurul Wahyuni|69|3|Penurunan Kesadaran
+1135|Agus Gunawan|45|2|Hipertensi & Pusing Berat
+1136|Rina Subagio|32|1|Kontrol Luka Jahitan
+1137|Fajar Zulkarnain|56|2|Nyeri Perut Akut
+1138|Intan Fauzi|24|1|Sakit Tenggorokan
+1139|Yusuf Sari|74|3|Nyeri Dada Kiri Menjalar
+1140|Nadia Kurniawan|39|2|Demam Tinggi 39.5 C
+1141|Wulan Lestari|21|1|Alergi Kulit Ringan
+1142|Irfan Pratama|48|2|Luka Robek Dalam
+1143|Arif Saputra|63|3|Sesak Napas Akut
+1144|Ratna Ningsih|36|1|Flu dan Batuk Ringan
+1145|Bayu Wijaya|52|2|Patah Tulang Tertutup
+1146|Anisa Kartika|29|1|Sakit Kepala Ringan
+1147|Taufik Nugroho|66|3|Gejala Stroke Mendadak
+1148|Laila Rahma|42|1|Pemeriksaan Tekanan Darah
+1149|Galih Santoso|57|2|Hipertensi & Pusing Berat
+1150|Reza Hakim|30|1|Nyeri Otot Ringan
+1151|Dian Maharani|60|3|Nyeri Dada Kiri Menjalar
+1152|Bagus Maulana|25|1|Flu dan Batuk Ringan
+1153|Ayu Handayani|50|2|Demam Tinggi 39.5 C
+1154|Cahyo Prabowo|33|1|Kontrol Luka Jahitan
+1155|Dina Permata|71|3|Penurunan Kesadaran
+1156|Farhan Susanto|41|2|Asma Kambuh Sedang
+1157|Gita Rahmawati|28|1|Alergi Kulit Ringan
+1158|Haris Purnama|55|2|Dehidrasi Sedang
+1159|Indra Wibowo|18|1|Sakit Kepala Ringan
+1160|Joko Hartono|67|3|Sesak Napas Akut
+1161|Kurnia Mulyani|46|2|Nyeri Perut Akut
+1162|Lina Sulistyo|34|1|Pemeriksaan Tekanan Darah
+1163|Novita Wahyuni|58|3|Pendarahan Hebat
+1164|Oki Gunawan|23|1|Flu dan Batuk Ringan
+1165|Panji Subagio|49|2|Hipertensi & Pusing Berat
+1166|Rendi Zulkarnain|37|1|Sakit Tenggorokan
+1167|Slamet Fauzi|75|3|Gejala Stroke Mendadak
+1168|Tariq Sari|44|2|Muntah Hebat
+1169|Umar Kurniawan|26|1|Kontrol Luka Jahitan
+1170|Vina Lestari|53|2|Demam Tinggi 39.5 C
+1171|Wawan Pratama|31|1|Alergi Kulit Ringan
+1172|Zainal Saputra|64|3|Nyeri Dada Kiri Menjalar
+1173|Lukman Ningsih|39|1|Flu dan Batuk Ringan
+1174|Kartika Wijaya|51|2|Patah Tulang Tertutup
+1175|Wahyu Kartika|20|1|Sakit Kepala Ringan
+1176|Utami Nugroho|69|3|Sesak Napas Akut
+1177|Gilang Rahma|45|2|Luka Robek Dalam
+1178|Indah Santoso|29|1|Pemeriksaan Tekanan Darah
+1179|Nugroho Hakim|56|2|Hipertensi & Pusing Berat
+1180|Maya Maharani|35|1|Nyeri Otot Ringan
+1181|Siti Maulana|72|3|Penurunan Kesadaran
+1182|Ahmad Handayani|42|1|Flu dan Batuk Ringan
+1183|Budi Prabowo|48|2|Nyeri Perut Akut
+1184|Citra Permata|24|1|Kontrol Luka Jahitan
+1185|Dewi Susanto|61|3|Gejala Stroke Mendadak
+1186|Eko Rahmawati|38|2|Dehidrasi Sedang
+1187|Fitri Purnama|27|1|Alergi Kulit Ringan
+1188|Hendra Wibowo|52|2|Demam Tinggi 39.5 C
+1189|Rizky Hartono|33|1|Sakit Kepala Ringan
+1190|Putri Mulyani|68|3|Nyeri Dada Kiri Menjalar
+1191|Dimas Sulistyo|40|1|Flu dan Batuk Ringan
+1192|Nurul Wahyuni|54|2|Asma Kambuh Sedang
+1193|Agus Gunawan|22|1|Pemeriksaan Tekanan Darah
+1194|Rina Subagio|65|3|Sesak Napas Akut
+1195|Fajar Zulkarnain|47|2|Hipertensi & Pusing Berat
+1196|Intan Fauzi|30|1|Sakit Tenggorokan
+1197|Yusuf Sari|59|3|Pendarahan Hebat
+1198|Nadia Kurniawan|36|1|Kontrol Luka Jahitan
+1199|Wulan Lestari|50|2|Muntah Hebat
+1200|Irfan Pratama|25|1|Flu dan Batuk Ringan
+1201|Arif Saputra|76|3|Penurunan Kesadaran
+1202|Ratna Ningsih|43|2|Demam Tinggi 39.5 C
+1203|Bayu Wijaya|29|1|Alergi Kulit Ringan
+1204|Anisa Kartika|55|2|Nyeri Perut Akut
+1205|Taufik Nugroho|32|1|Sakit Kepala Ringan
+1206|Laila Rahma|63|3|Nyeri Dada Kiri Menjalar
+1207|Galih Santoso|41|1|Pemeriksaan Tekanan Darah
+1208|Reza Hakim|49|2|Patah Tulang Tertutup
+1209|Dian Maharani|21|1|Flu dan Batuk Ringan
+1210|Bagus Maulana|70|3|Gejala Stroke Mendadak
+1211|Ayu Handayani|38|2|Dehidrasi Sedang
+1212|Cahyo Prabowo|26|1|Kontrol Luka Jahitan
+1213|Dina Permata|57|2|Hipertensi & Pusing Berat
+1214|Farhan Susanto|34|1|Nyeri Otot Ringan
+1215|Gita Rahmawati|66|3|Sesak Napas Akut
+1216|Haris Purnama|44|1|Flu dan Batuk Ringan
+1217|Indra Wibowo|51|2|Luka Robek Dalam
+1218|Joko Hartono|23|1|Alergi Kulit Ringan
+1219|Kurnia Mulyani|62|3|Nyeri Dada Kiri Menjalar
+1220|Lina Sulistyo|39|2|Demam Tinggi 39.5 C
+1221|Novita Wahyuni|28|1|Sakit Kepala Ringan
+1222|Oki Gunawan|53|2|Asma Kambuh Sedang
+1223|Panji Subagio|19|1|Pemeriksaan Tekanan Darah
+1224|Rendi Zulkarnain|74|3|Penurunan Kesadaran
+1225|Slamet Fauzi|46|2|Nyeri Perut Akut
+1226|Tariq Sari|31|1|Flu dan Batuk Ringan
+1227|Umar Kurniawan|60|3|Pendarahan Hebat
+1228|Vina Lestari|37|1|Kontrol Luka Jahitan
+1229|Wawan Pratama|48|2|Hipertensi & Pusing Berat
+1230|Zainal Saputra|24|1|Sakit Tenggorokan
+1231|Lukman Ningsih|69|3|Gejala Stroke Mendadak
+1232|Kartika Wijaya|42|2|Muntah Hebat
+1233|Wahyu Kartika|27|1|Alergi Kulit Ringan
+1234|Utami Nugroho|54|2|Dehidrasi Sedang
+1235|Gilang Rahma|35|1|Flu dan Batuk Ringan
+1236|Indah Santoso|67|3|Sesak Napas Akut
+1237|Nugroho Hakim|45|2|Demam Tinggi 39.5 C
+1238|Maya Maharani|30|1|Sakit Kepala Ringan
+1239|Siti Maulana|58|3|Nyeri Dada Kiri Menjalar
+1240|Ahmad Handayani|33|1|Pemeriksaan Tekanan Darah
+1241|Budi Prabowo|50|2|Patah Tulang Tertutup
+1242|Citra Permata|22|1|Kontrol Luka Jahitan
+1243|Dewi Susanto|73|3|Penurunan Kesadaran
+1244|Eko Rahmawati|40|2|Nyeri Perut Akut
+1245|Fitri Purnama|29|1|Flu dan Batuk Ringan
+1246|Hendra Wibowo|56|2|Hipertensi & Pusing Berat
+1247|Rizky Hartono|36|1|Nyeri Otot Ringan
+1248|Putri Mulyani|64|3|Gejala Stroke Mendadak
+1249|Dimas Sulistyo|43|1|Alergi Kulit Ringan
+1250|Nurul Wahyuni|49|2|Asma Kambuh Sedang
+1251|Agus Gunawan|25|1|Sakit Kepala Ringan
+1252|Rina Subagio|71|3|Sesak Napas Akut
+1253|Fajar Zulkarnain|47|2|Demam Tinggi 39.5 C
+1254|Intan Fauzi|32|1|Flu dan Batuk Ringan
+1255|Yusuf Sari|61|3|Nyeri Dada Kiri Menjalar
+1256|Nadia Kurniawan|38|2|Luka Robek Dalam
+1257|Wulan Lestari|20|1|Pemeriksaan Tekanan Darah
+1258|Irfan Pratama|52|2|Dehidrasi Sedang
+1259|Arif Saputra|34|1|Kontrol Luka Jahitan
+1260|Ratna Ningsih|68|3|Pendarahan Hebat
+1261|Bayu Wijaya|41|2|Hipertensi & Pusing Berat
+1262|Anisa Kartika|28|1|Sakit Tenggorokan
+1263|Taufik Nugroho|55|2|Muntah Hebat
+1264|Laila Rahma|23|1|Flu dan Batuk Ringan
+1265|Galih Santoso|75|3|Penurunan Kesadaran
+1266|Reza Hakim|44|2|Nyeri Perut Akut
+1267|Dian Maharani|31|1|Alergi Kulit Ringan
+1268|Bagus Maulana|59|3|Gejala Stroke Mendadak
+1269|Ayu Handayani|39|1|Sakit Kepala Ringan
+1270|Cahyo Prabowo|53|2|Demam Tinggi 39.5 C
+1271|Dina Permata|27|1|Flu dan Batuk Ringan
+1272|Farhan Susanto|65|3|Nyeri Dada Kiri Menjalar
+1273|Gita Rahmawati|46|2|Patah Tulang Tertutup
+1274|Haris Purnama|21|1|Pemeriksaan Tekanan Darah
+1275|Indra Wibowo|51|2|Asma Kambuh Sedang
+1276|Joko Hartono|35|1|Kontrol Luka Jahitan
+1277|Kurnia Mulyani|72|3|Sesak Napas Akut
+1278|Lina Sulistyo|42|1|Nyeri Otot Ringan
+1279|Novita Wahyuni|48|2|Hipertensi & Pusing Berat
+1280|Oki Gunawan|26|1|Flu dan Batuk Ringan
+1281|Panji Subagio|63|3|Penurunan Kesadaran
+1282|Rendi Zulkarnain|37|2|Dehidrasi Sedang
+1283|Slamet Fauzi|29|1|Alergi Kulit Ringan
+1284|Tariq Sari|57|2|Nyeri Perut Akut
+1285|Umar Kurniawan|33|1|Sakit Kepala Ringan
+1286|Vina Lestari|66|3|Gejala Stroke Mendadak
+1287|Wawan Pratama|45|2|Demam Tinggi 39.5 C
+1288|Zainal Saputra|24|1|Flu dan Batuk Ringan
+1289|Lukman Ningsih|60|3|Nyeri Dada Kiri Menjalar
+1290|Kartika Wijaya|40|1|Pemeriksaan Tekanan Darah
+1291|Wahyu Kartika|54|2|Luka Robek Dalam
+1292|Utami Nugroho|22|1|Kontrol Luka Jahitan
+1293|Gilang Rahma|70|3|Sesak Napas Akut
+1294|Indah Santoso|43|2|Muntah Hebat
+1295|Nugroho Hakim|30|1|Sakit Tenggorokan
+1296|Maya Maharani|56|2|Hipertensi & Pusing Berat
+1297|Siti Maulana|19|1|Flu dan Batuk Ringan
+1298|Ahmad Handayani|64|3|Pendarahan Hebat
+1299|Budi Prabowo|36|1|Alergi Kulit Ringan
+1300|Citra Permata|49|2|Asma Kambuh Sedang
+1301|Ahmad Pratama Santoso|68|3|Nyeri Dada Kiri Menjalar
+1302|Budi Kusuma Subagio|25|1|Flu dan Batuk Ringan
+1303|Citra Wijaya Hartono|47|2|Demam Tinggi 39.5 C
+1304|Dewi Saputra Aminah|31|1|Kontrol Luka Jahitan
+1305|Eko Lestari Wibowo|59|3|Sesak Napas Akut
+1306|Fitri Permata Susanto|42|2|Nyeri Perut Akut
+1307|Gilang Hidayat Purnama|28|1|Alergi Kulit Ringan
+1308|Hendra Ningsih Sari|53|2|Hipertensi & Pusing Berat
+1309|Indah Setiawan Ramadhan|35|1|Sakit Kepala Ringan
+1310|Joko Rahmawati Fauzi|74|3|Gejala Stroke Mendadak
+1311|Kartika Pratama Kurniawan|22|1|Pemeriksaan Tekanan Darah
+1312|Lukman Kusuma Handayani|48|2|Dehidrasi Sedang
+1313|Maya Wijaya Prabowo|39|1|Flu dan Batuk Ringan
+1314|Nugroho Saputra Sulistyo|61|3|Penurunan Kesadaran
+1315|Putri Lestari Wahyuni|44|2|Patah Tulang Tertutup
+1316|Rizky Permata Gunawan|27|1|Sakit Tenggorokan
+1317|Siti Hidayat Utomo|56|2|Asma Kambuh Sedang
+1318|Taufik Ningsih Mulyani|33|1|Nyeri Otot Ringan
+1319|Utami Setiawan Hakim|65|3|Nyeri Dada Kiri Menjalar
+1320|Wahyu Rahmawati Zulkarnain|40|1|Kontrol Luka Jahitan
+1321|Ahmad Kusuma Hartono|50|2|Demam Tinggi 39.5 C
+1322|Budi Wijaya Aminah|24|1|Flu dan Batuk Ringan
+1323|Citra Saputra Wibowo|71|3|Sesak Napas Akut
+1324|Dewi Lestari Susanto|37|2|Luka Robek Dalam
+1325|Eko Permata Purnama|29|1|Alergi Kulit Ringan
+1326|Fitri Hidayat Sari|54|2|Hipertensi & Pusing Berat
+1327|Gilang Ningsih Ramadhan|21|1|Sakit Kepala Ringan
+1328|Hendra Setiawan Fauzi|63|3|Pendarahan Hebat
+1329|Indah Rahmawati Kurniawan|45|2|Nyeri Perut Akut
+1330|Joko Pratama Handayani|32|1|Pemeriksaan Tekanan Darah
+1331|Kartika Kusuma Prabowo|69|3|Gejala Stroke Mendadak
+1332|Lukman Wijaya Sulistyo|41|1|Flu dan Batuk Ringan
+1333|Maya Saputra Wahyuni|52|2|Muntah Hebat
+1334|Nugroho Lestari Gunawan|26|1|Kontrol Luka Jahitan
+1335|Putri Permata Utomo|58|3|Nyeri Dada Kiri Menjalar
+1336|Rizky Hidayat Mulyani|36|2|Dehidrasi Sedang
+1337|Siti Ningsih Hakim|23|1|Alergi Kulit Ringan
+1338|Taufik Setiawan Zulkarnain|49|2|Demam Tinggi 39.5 C
+1339|Utami Rahmawati Santoso|34|1|Sakit Kepala Ringan
+1340|Wahyu Pratama Subagio|76|3|Penurunan Kesadaran
+1341|Ahmad Wijaya Aminah|43|1|Flu dan Batuk Ringan
+1342|Budi Saputra Wibowo|55|2|Hipertensi & Pusing Berat
+1343|Citra Lestari Susanto|30|1|Sakit Tenggorokan
+1344|Dewi Permata Purnama|62|3|Sesak Napas Akut
+1345|Eko Hidayat Sari|46|2|Asma Kambuh Sedang
+1346|Fitri Ningsih Ramadhan|19|1|Pemeriksaan Tekanan Darah
+1347|Gilang Setiawan Fauzi|51|2|Patah Tulang Tertutup
+1348|Hendra Rahmawati Kurniawan|38|1|Nyeri Otot Ringan
+1349|Indah Pratama Handayani|67|3|Gejala Stroke Mendadak
+1350|Joko Kusuma Prabowo|28|1|Flu dan Batuk Ringan
+1351|Kartika Saputra Sulistyo|48|2|Nyeri Perut Akut
+1352|Lukman Lestari Wahyuni|33|1|Kontrol Luka Jahitan
+1353|Maya Permata Gunawan|64|3|Nyeri Dada Kiri Menjalar
+1354|Nugroho Hidayat Utomo|41|1|Alergi Kulit Ringan
+1355|Putri Ningsih Mulyani|53|2|Demam Tinggi 39.5 C
+1356|Rizky Setiawan Hakim|25|1|Sakit Kepala Ringan
+1357|Siti Rahmawati Zulkarnain|70|3|Sesak Napas Akut
+1358|Taufik Pratama Santoso|44|2|Luka Robek Dalam
+1359|Utami Kusuma Subagio|29|1|Flu dan Batuk Ringan
+1360|Wahyu Wijaya Hartono|57|2|Hipertensi & Pusing Berat
+1361|Ahmad Lestari Susanto|35|1|Pemeriksaan Tekanan Darah
+1362|Budi Permata Purnama|66|3|Penurunan Kesadaran
+1363|Citra Hidayat Sari|42|2|Dehidrasi Sedang
+1364|Dewi Ningsih Ramadhan|24|1|Alergi Kulit Ringan
+1365|Eko Setiawan Fauzi|60|3|Pendarahan Hebat
+1366|Fitri Rahmawati Kurniawan|39|1|Flu dan Batuk Ringan
+1367|Gilang Pratama Handayani|50|2|Muntah Hebat
+1368|Hendra Kusuma Prabowo|27|1|Sakit Tenggorokan
+1369|Indah Wijaya Sulistyo|73|3|Gejala Stroke Mendadak
+1370|Joko Saputra Wahyuni|45|2|Nyeri Perut Akut
+1371|Kartika Permata Gunawan|31|1|Kontrol Luka Jahitan
+1372|Lukman Hidayat Utomo|54|2|Asma Kambuh Sedang
+1373|Maya Ningsih Mulyani|22|1|Sakit Kepala Ringan
+1374|Nugroho Setiawan Hakim|61|3|Nyeri Dada Kiri Menjalar
+1375|Putri Rahmawati Zulkarnain|37|1|Flu dan Batuk Ringan
+1376|Rizky Pratama Santoso|49|2|Demam Tinggi 39.5 C
+1377|Siti Kusuma Subagio|26|1|Nyeri Otot Ringan
+1378|Taufik Wijaya Hartono|68|3|Sesak Napas Akut
+1379|Utami Saputra Aminah|43|2|Hipertensi & Pusing Berat
+1380|Wahyu Lestari Wibowo|30|1|Pemeriksaan Tekanan Darah
+1381|Ahmad Hidayat Purnama|56|2|Patah Tulang Tertutup
+1382|Budi Ningsih Sari|23|1|Alergi Kulit Ringan
+1383|Citra Setiawan Ramadhan|72|3|Penurunan Kesadaran
+1384|Dewi Rahmawati Fauzi|40|1|Flu dan Batuk Ringan
+1385|Eko Pratama Kurniawan|52|2|Dehidrasi Sedang
+1386|Fitri Kusuma Handayani|34|1|Kontrol Luka Jahitan
+1387|Gilang Wijaya Prabowo|65|3|Gejala Stroke Mendadak
+1388|Hendra Saputra Sulistyo|46|2|Nyeri Perut Akut
+1389|Indah Lestari Wahyuni|28|1|Sakit Kepala Ringan
+1390|Joko Permata Gunawan|59|3|Nyeri Dada Kiri Menjalar
+1391|Kartika Ningsih Utomo|36|1|Flu dan Batuk Ringan
+1392|Lukman Setiawan Mulyani|48|2|Luka Robek Dalam
+1393|Maya Rahmawati Hakim|21|1|Sakit Tenggorokan
+1394|Nugroho Pratama Zulkarnain|67|3|Sesak Napas Akut
+1395|Putri Kusuma Santoso|44|2|Demam Tinggi 39.5 C
+1396|Rizky Wijaya Subagio|32|1|Alergi Kulit Ringan
+1397|Siti Saputra Hartono|55|2|Hipertensi & Pusing Berat
+1398|Taufik Lestari Aminah|25|1|Pemeriksaan Tekanan Darah
+1399|Utami Permata Wibowo|63|3|Pendarahan Hebat
+1400|Wahyu Hidayat Susanto|38|1|Flu dan Batuk Ringan
+1401|Raden Mas Suryo|74|3|Nyeri Dada Kiri Menjalar
+1402|Endah Puspitasari|29|1|Flu dan Batuk Ringan
+1403|Bambang Pamungkas|51|2|Hipertensi & Pusing Berat
+1404|Sri Wahyuningsih|36|1|Kontrol Luka Jahitan
+1405|Dedi Kurniawan|44|2|Demam Tinggi 39.5 C
+1406|Yulia Citra|62|3|Sesak Napas Akut
+1407|Heri Susanto|27|1|Alergi Kulit Ringan
+1408|Neneng Hasanah|49|2|Nyeri Perut Akut
+1409|Agung Laksono|33|1|Sakit Kepala Ringan
+1410|Retno Wulandari|69|3|Gejala Stroke Mendadak
+1411|Sudirman Said|55|2|Dehidrasi Sedang
+1412|Melati Kusuma|22|1|Pemeriksaan Tekanan Darah
+1413|Prasetyo Utomo|41|1|Flu dan Batuk Ringan
+1414|Siska Kohl|30|2|Muntah Hebat
+1415|Ridwan Kamil|66|3|Penurunan Kesadaran
+1416|Titi Kamal|38|1|Nyeri Otot Ringan
+1417|Andi Mallarangeng|53|2|Asma Kambuh Sedang
+1418|Nabila Syakieb|25|1|Sakit Tenggorokan
+1419|Surya Saputra|60|3|Nyeri Dada Kiri Menjalar
+1420|Maudy Ayunda|31|1|Alergi Kulit Ringan
+1421|Giring Ganesha|46|2|Patah Tulang Tertutup
+1422|Raisa Andriana|34|1|Flu dan Batuk Ringan
+1423|Afgan Syahreza|35|2|Demam Tinggi 39.5 C
+1424|Isyana Sarasvati|28|1|Kontrol Luka Jahitan
+1425|Tulus Rusydi|71|3|Sesak Napas Akut
+1426|Yura Yunita|32|1|Sakit Kepala Ringan
+1427|Vidi Aldiano|48|2|Hipertensi & Pusing Berat
+1428|Sherina Munaf|26|1|Pemeriksaan Tekanan Darah
+1429|Nicholas Saputra|58|3|Pendarahan Hebat
+1430|Adinia Wirasti|40|2|Nyeri Perut Akut
+1431|Reza Rahadian|37|1|Flu dan Batuk Ringan
+1432|Tara Basro|45|2|Luka Robek Dalam
+1433|Chicco Jerikho|64|3|Gejala Stroke Mendadak
+1434|Putri Marino|29|1|Alergi Kulit Ringan
+1435|Abimana Aryasatya|52|2|Dehidrasi Sedang
+1436|Marsha Timothy|39|1|Sakit Tenggorokan
+1437|Vino Bastian|67|3|Nyeri Dada Kiri Menjalar
+1438|Laudya Cynthia|35|1|Kontrol Luka Jahitan
+1439|Lukman Sardi|54|2|Demam Tinggi 39.5 C
+1440|Happy Salma|43|1|Flu dan Batuk Ringan
+1441|Iko Uwais|42|2|Patah Tulang Tertutup
+1442|Audy Item|33|1|Sakit Kepala Ringan
+1443|Joe Taslim|70|3|Penurunan Kesadaran
+1444|Julie Estelle|31|1|Pemeriksaan Tekanan Darah
+1445|Yayan Ruhian|56|2|Hipertensi & Pusing Berat
+1446|Cecep Arif|47|1|Nyeri Otot Ringan
+1447|Ario Bayu|61|3|Sesak Napas Akut
+1448|Hannah Al Rashid|36|2|Asma Kambuh Sedang
+1449|Oka Antara|44|1|Alergi Kulit Ringan
+1450|Asmara Abigail|27|1|Flu dan Batuk Ringan
+1451|Jefri Nichol|24|2|Luka Robek Dalam
+1452|Amanda Rawles|23|1|Kontrol Luka Jahitan
+1453|Iqbaal Ramadhan|25|1|Sakit Kepala Ringan
+1454|Vanesha Prescilla|24|2|Demam Tinggi 39.5 C
+1455|Angga Yunanda|65|3|Nyeri Dada Kiri Menjalar
+1456|Shenina Cinnamon|26|1|Flu dan Batuk Ringan
+1457|Bryan Domani|49|2|Nyeri Perut Akut
+1458|Mawar Eva|22|1|Alergi Kulit Ringan
+1459|Rizky Nazar|58|3|Gejala Stroke Mendadak
+1460|Syifa Hadju|27|1|Pemeriksaan Tekanan Darah
+1461|Verrell Bramasta|50|2|Hipertensi & Pusing Berat
+1462|Natasha Wilona|28|1|Sakit Tenggorokan
+1463|Aliando Syarief|72|3|Sesak Napas Akut
+1464|Prilly Latuconsina|29|1|Flu dan Batuk Ringan
+1465|Kevin Julio|45|2|Dehidrasi Sedang
+1466|Jessica Mila|31|1|Kontrol Luka Jahitan
+1467|Ricky Harun|63|3|Pendarahan Hebat
+1468|Herfiza Novianti|35|1|Sakit Kepala Ringan
+1469|Dimas Anggara|52|2|Muntah Hebat
+1470|Nadine Chandrawinata|39|1|Alergi Kulit Ringan
+1471|Hamish Daud|68|3|Penurunan Kesadaran
+1472|Baim Wong|43|2|Demam Tinggi 39.5 C
+1473|Paula Verhoeven|36|1|Flu dan Batuk Ringan
+1474|Raffi Ahmad|54|2|Hipertensi & Pusing Berat
+1475|Nagita Slavina|37|1|Pemeriksaan Tekanan Darah
+1476|Irwansyah|61|3|Nyeri Dada Kiri Menjalar
+1477|Zaskia Sungkar|34|1|Nyeri Otot Ringan
+1478|Teuku Wisnu|48|2|Patah Tulang Tertutup
+1479|Shireen Sungkar|32|1|Flu dan Batuk Ringan
+1480|Dude Harlino|73|3|Sesak Napas Akut
+1481|Alyssa Soebandono|33|1|Kontrol Luka Jahitan
+1482|Christian Sugiono|46|2|Nyeri Perut Akut
+1483|Darius Sinathrya|40|1|Alergi Kulit Ringan
+1484|Donna Agnesia|55|2|Asma Kambuh Sedang
+1485|Ananda Omesh|38|1|Sakit Kepala Ringan
+1486|Dian Ayu|66|3|Gejala Stroke Mendadak
+1487|Gading Marten|42|1|Flu dan Batuk Ringan
+1488|Andhika Pratama|51|2|Demam Tinggi 39.5 C
+1489|Ussy Sulistiawaty|44|1|Sakit Tenggorokan
+1490|Ruben Onsu|60|3|Nyeri Dada Kiri Menjalar
+1491|Sarwendah Tan|35|1|Pemeriksaan Tekanan Darah
+1492|Irfan Hakim|49|2|Dehidrasi Sedang
+1493|Ramzi|47|1|Flu dan Batuk Ringan
+1494|Gilang Dirga|53|2|Hipertensi & Pusing Berat
+1495|Adiezty Fersa|30|1|Kontrol Luka Jahitan
+1496|Denny Cagur|69|3|Penurunan Kesadaran
+1497|Shanty Widihastuti|41|1|Alergi Kulit Ringan
+1498|Wendi Cagur|45|2|Luka Robek Dalam
+1499|Ayu Dewi|39|1|Sakit Kepala Ringan
+1500|Regi Datau|64|3|Sesak Napas Akut
+1501|Hendra Setiawan|57|2|Hipertensi & Pusing Berat
+1502|Mohammad Ahsan|36|1|Flu dan Batuk Ringan
+1503|Kevin Sanjaya|28|2|Patah Tulang Tertutup
+1504|Marcus Gideon|33|1|Kontrol Luka Jahitan
+1505|Greysia Polii|67|3|Nyeri Dada Kiri Menjalar
+1506|Apriyani Rahayu|26|1|Nyeri Otot Ringan
+1507|Anthony Ginting|48|2|Demam Tinggi 39.5 C
+1508|Jonatan Christie|27|1|Alergi Kulit Ringan
+1509|Fajar Alfian|52|2|Nyeri Perut Akut
+1510|Rian Ardianto|29|1|Sakit Kepala Ringan
+1511|Gregoria Mariska|71|3|Gejala Stroke Mendadak
+1512|Liliyana Natsir|38|1|Pemeriksaan Tekanan Darah
+1513|Tontowi Ahmad|46|2|Dehidrasi Sedang
+1514|Susi Susanti|54|1|Flu dan Batuk Ringan
+1515|Alan Budikusuma|62|3|Sesak Napas Akut
+1516|Rudy Hartono|75|3|Penurunan Kesadaran
+1517|Liem Swie King|68|2|Hipertensi & Pusing Berat
+1518|Icuk Sugiarto|61|1|Kontrol Luka Jahitan
+1519|Ardy Wiranata|53|2|Asma Kambuh Sedang
+1520|Hariyanto Arbi|51|1|Sakit Tenggorokan
+1521|Candra Wijaya|49|2|Muntah Hebat
+1522|Sigit Budiarto|48|1|Alergi Kulit Ringan
+1523|Rexy Mainaky|56|3|Pendarahan Hebat
+1524|Ricky Subagja|52|1|Flu dan Batuk Ringan
+1525|Markis Kido|40|2|Demam Tinggi 39.5 C
+1526|Hendra Aprida|42|1|Sakit Kepala Ringan
+1527|Sony Dwi Kuncoro|39|2|Luka Robek Dalam
+1528|Simon Santoso|38|1|Pemeriksaan Tekanan Darah
+1529|Maria Kristin|37|1|Nyeri Otot Ringan
+1530|Adrianti Firdasari|36|2|Nyeri Perut Akut
+1531|Bambang Sutrisno|64|3|Nyeri Dada Kiri Menjalar
+1532|Slamet Rahardjo|70|2|Hipertensi & Pusing Berat
+1533|Christine Hakim|66|1|Kontrol Luka Jahitan
+1534|Didi Petet|58|3|Sesak Napas Akut
+1535|Deddy Mizwar|69|2|Dehidrasi Sedang
+1536|Mathias Muchus|65|1|Flu dan Batuk Ringan
+1537|Mira Lesmana|59|1|Alergi Kulit Ringan
+1538|Riri Riza|54|2|Demam Tinggi 39.5 C
+1539|Garin Nugroho|63|3|Gejala Stroke Mendadak
+1540|Hanung Bramantyo|48|1|Sakit Kepala Ringan
+1541|Zaskia Adya Mecca|36|2|Asma Kambuh Sedang
+1542|Joko Anwar|47|1|Pemeriksaan Tekanan Darah
+1543|Timo Tjahjanto|43|2|Patah Tulang Tertutup
+1544|Kimo Stamboel|44|1|Flu dan Batuk Ringan
+1545|Ernest Prakasa|41|1|Sakit Tenggorokan
+1546|Meira Anastasia|40|2|Nyeri Perut Akut
+1547|Raditya Dika|39|1|Kontrol Luka Jahitan
+1548|Anissa Aziza|30|1|Alergi Kulit Ringan
+1549|Pandji Pragiwaksono|45|3|Pendarahan Hebat
+1550|Gamila Arief|42|1|Flu dan Batuk Ringan
+1551|Abdur Arsyad|35|2|Demam Tinggi 39.5 C
+1552|Arie Kriting|38|1|Sakit Kepala Ringan
+1553|Indah Permatasari|27|1|Pemeriksaan Tekanan Darah
+1554|Babe Cabita|34|2|Muntah Hebat
+1555|Dodit Mulyanto|39|1|Nyeri Otot Ringan
+1556|Ge Pamungkas|35|2|Luka Robek Dalam
+1557|Anastasia Herzigova|31|1|Flu dan Batuk Ringan
+1558|Soleh Solihun|44|2|Hipertensi & Pusing Berat
+1559|Uus Wijaksana|33|1|Kontrol Luka Jahitan
+1560|Kartika Wijaksana|32|1|Alergi Kulit Ringan
+1561|Bintang Emon|28|2|Dehidrasi Sedang
+1562|Kiky Saputri|30|1|Sakit Tenggorokan
+1563|Rigen Rakelna|32|1|Flu dan Batuk Ringan
+1564|Indra Jegel|34|2|Nyeri Perut Akut
+1565|Boris Bokir|36|1|Sakit Kepala Ringan
+1566|Bene Dion|34|2|Demam Tinggi 39.5 C
+1567|Oki Rengga|33|1|Pemeriksaan Tekanan Darah
+1568|Mamat Alkatiri|31|1|Alergi Kulit Ringan
+1569|Praz Teguh|32|2|Asma Kambuh Sedang
+1570|Tretan Muslim|33|1|Flu dan Batuk Ringan
+1571|Coki Pardede|36|1|Kontrol Luka Jahitan
+1572|Adriano Qalbi|40|2|Hipertensi & Pusing Berat
+1573|Gilang Bhaskara|35|1|Nyeri Otot Ringan
+1574|Ryan Adriandhy|34|1|Sakit Kepala Ringan
+1575|Yudha Keling|30|2|Patah Tulang Tertutup
+1576|David Nurbianto|34|1|Flu dan Batuk Ringan
+1577|Rahmet Ababil|27|1|Alergi Kulit Ringan
+1578|Dzawin Nur|32|2|Dehidrasi Sedang
+1579|Fico Fachriza|30|1|Pemeriksaan Tekanan Darah
+1580|Ananta Rispo|33|1|Sakit Tenggorokan
+1581|Hifdzi Khoir|32|2|Nyeri Perut Akut
+1582|Ardit Erwandha|32|1|Flu dan Batuk Ringan
+1583|Neneng Risma|26|1|Kontrol Luka Jahitan
+1584|Arafah Rianti|26|2|Demam Tinggi 39.5 C
+1585|Halda Rianta|20|1|Sakit Kepala Ringan
+1586|Boah Sartika|24|1|Alergi Kulit Ringan
+1587|Musdalifah Basri|26|2|Muntah Hebat
+1588|Ate Suherman|31|1|Flu dan Batuk Ringan
+1589|Nopek Novian|28|1|Pemeriksaan Tekanan Darah
+1590|Yono Bakrie|29|2|Luka Robek Dalam
+1591|Gautama Shindu|31|1|Nyeri Otot Ringan
+1592|Bonar Manalu|33|1|Sakit Kepala Ringan
+1593|Dany Beler|30|2|Hipertensi & Pusing Berat
+1594|Popon Kerok|32|1|Flu dan Batuk Ringan
+1595|Wawan Cikuk|34|1|Kontrol Luka Jahitan
+1596|Egi Haw|25|2|Asma Kambuh Sedang
+1597|Ridwan Remin|32|1|Alergi Kulit Ringan
+1598|Aci Resti|26|1|Sakit Tenggorokan
+1599|Hernawan Yoga|34|2|Dehidrasi Sedang
+1600|Rindra Dana|33|1|Flu dan Batuk Ringan
+1601|Sutrisno Hadi|73|3|Nyeri Dada Kiri Menjalar
+1602|Mulyono|61|2|Hipertensi & Pusing Berat
+1603|Sukmawati|45|1|Flu dan Batuk Ringan
+1604|Haryanto|52|2|Demam Tinggi 39.5 C
+1605|Suryani|34|1|Kontrol Luka Jahitan
+1606|Supriyadi|68|3|Sesak Napas Akut
+1607|Sumarni|49|2|Nyeri Perut Akut
+1608|Sugeng Riyadi|37|1|Alergi Kulit Ringan
+1609|Sulasmi|56|2|Dehidrasi Sedang
+1610|Suharto|77|3|Penurunan Kesadaran
+1611|Sunarti|41|1|Sakit Kepala Ringan
+1612|Suyanto|50|2|Patah Tulang Tertutup
+1613|Siti Fatimah|28|1|Pemeriksaan Tekanan Darah
+1614|Abdul Rahman|64|3|Gejala Stroke Mendadak
+1615|Nurhayati|39|1|Flu dan Batuk Ringan
+1616|Muhammad Ali|46|2|Asma Kambuh Sedang
+1617|Aisyah Putri|23|1|Sakit Tenggorokan
+1618|Hasan Basri|59|3|Pendarahan Hebat
+1619|Khadijah|32|1|Nyeri Otot Ringan
+1620|Usman Bin Affan|54|2|Hipertensi & Pusing Berat
+1621|Zainab|27|1|Kontrol Luka Jahitan
+1622|Ali Imran|66|3|Nyeri Dada Kiri Menjalar
+1623|Halimah|43|2|Demam Tinggi 39.5 C
+1624|Ibrahim|31|1|Alergi Kulit Ringan
+1625|Sarah Amelia|48|2|Muntah Hebat
+1626|Ismail Marzuki|70|3|Sesak Napas Akut
+1627|Hajar Aswad|35|1|Flu dan Batuk Ringan
+1628|Yunus|51|2|Luka Robek Dalam
+1629|Maryam|29|1|Sakit Kepala Ringan
+1630|Zakaria|63|3|Gejala Stroke Mendadak
+1631|Yahya|42|1|Pemeriksaan Tekanan Darah
+1632|Isa Almasih|47|2|Nyeri Perut Akut
+1633|Musa|58|3|Penurunan Kesadaran
+1634|Harun|36|1|Flu dan Batuk Ringan
+1635|Daud|53|2|Dehidrasi Sedang
+1636|Sulaiman|30|1|Kontrol Luka Jahitan
+1637|Ayub|65|3|Nyeri Dada Kiri Menjalar
+1638|Nuh|44|2|Hipertensi & Pusing Berat
+1639|Idris|25|1|Alergi Kulit Ringan
+1640|Adam|55|2|Demam Tinggi 39.5 C
+1641|Hawa|33|1|Sakit Tenggorokan
+1642|Luth|69|3|Sesak Napas Akut
+1643|Syu'aib|40|1|Flu dan Batuk Ringan
+1644|Shaleh|49|2|Asma Kambuh Sedang
+1645|Hud|26|1|Sakit Kepala Ringan
+1646|Dzulkifli|62|3|Pendarahan Hebat
+1647|Ilyas|38|1|Nyeri Otot Ringan
+1648|Ilyasa|52|2|Patah Tulang Tertutup
+1649|Ya'qub|67|3|Gejala Stroke Mendadak
+1650|Binyamin|34|1|Pemeriksaan Tekanan Darah
+1651|Ketut Suardana|60|3|Nyeri Dada Kiri Menjalar
+1652|Made Wirawan|45|2|Demam Tinggi 39.5 C
+1653|Nyoman Adi|29|1|Flu dan Batuk Ringan
+1654|Wayan Sudirman|54|2|Hipertensi & Pusing Berat
+1655|Putu Ayu|32|1|Kontrol Luka Jahitan
+1656|Kadek Devi|27|1|Alergi Kulit Ringan
+1657|Komang Tri|68|3|Sesak Napas Akut
+1658|Gede Bagus|41|2|Nyeri Perut Akut
+1659|Luh Putu|35|1|Sakit Kepala Ringan
+1660|Ida Bagus Mantra|72|3|Penurunan Kesadaran
+1661|Anak Agung Ngurah|48|2|Dehidrasi Sedang
+1662|Gusti Ayu|24|1|Pemeriksaan Tekanan Darah
+1663|Tjokorda Gde|59|3|Gejala Stroke Mendadak
+1664|Desak Made|38|1|Flu dan Batuk Ringan
+1665|Ni Luh Sari|51|2|Muntah Hebat
+1666|I Wayan Koster|63|3|Nyeri Dada Kiri Menjalar
+1667|I Made Mangku|43|1|Sakit Tenggorokan
+1668|I Nyoman Nuarta|56|2|Luka Robek Dalam
+1669|I Ketut Gedong|30|1|Nyeri Otot Ringan
+1670|Ni Ketut Mahadewi|46|2|Asma Kambuh Sedang
+1671|Butet Manurung|49|2|Demam Tinggi 39.5 C
+1672|Toba Sinaga|37|1|Flu dan Batuk Ringan
+1673|Poltak Raja|65|3|Sesak Napas Akut
+1674|Uli Simanjuntak|28|1|Alergi Kulit Ringan
+1675|Binsar Siregar|53|2|Hipertensi & Pusing Berat
+1676|Tiurma Hutapea|33|1|Kontrol Luka Jahitan
+1677|Hotman Paris|64|3|Pendarahan Hebat
+1678|Ruhut Sitompul|58|2|Nyeri Perut Akut
+1679|Luhut Pandjaitan|76|3|Gejala Stroke Mendadak
+1680|Sihar Sitorus|44|1|Sakit Kepala Ringan
+1681|Maruarar Sirait|52|2|Patah Tulang Tertutup
+1682|Effendi Simbolon|57|1|Pemeriksaan Tekanan Darah
+1683|Trimedya Panjaitan|61|3|Nyeri Dada Kiri Menjalar
+1684|Junimart Girsang|47|2|Dehidrasi Sedang
+1685|Masinton Pasaribu|50|1|Flu dan Batuk Ringan
+1686|Adian Napitupulu|48|2|Asma Kambuh Sedang
+1687|Panda Nababan|74|3|Penurunan Kesadaran
+1688|Putra Nababan|45|1|Sakit Tenggorokan
+1689|Sukur Nababan|51|2|Demam Tinggi 39.5 C
+1690|Charles Honoris|39|1|Alergi Kulit Ringan
+1691|Sofyan Tan|66|3|Sesak Napas Akut
+1692|Bane Raja Manalu|36|1|Kontrol Luka Jahitan
+1693|Rapidin Simbolon|55|2|Hipertensi & Pusing Berat
+1694|Sihar Lumbantobing|31|1|Flu dan Batuk Ringan
+1695|Rony Parulian|23|2|Luka Robek Dalam
+1696|Lyodra Ginting|21|1|Sakit Kepala Ringan
+1697|Judika Sihotang|45|2|Nyeri Perut Akut
+1698|Duma Riris|40|1|Pemeriksaan Tekanan Darah
+1699|Sammy Simorangkir|42|3|Pendarahan Hebat
+1700|Viviane Tjeuw|37|1|Nyeri Otot Ringan
+1701|Daeng Mattiro|67|3|Nyeri Dada Kiri Menjalar
+1702|Andi Tenri|34|1|Flu dan Batuk Ringan
+1703|Karaeng Galesong|52|2|Demam Tinggi 39.5 C
+1704|Besek Sugiarti|28|1|Kontrol Luka Jahitan
+1705|La Ode Muhammad|61|3|Sesak Napas Akut
+1706|Wa Ode Siti|43|2|Nyeri Perut Akut
+1707|Syahrul Yasin|69|3|Gejala Stroke Mendadak
+1708|Nurdin Abdullah|60|2|Hipertensi & Pusing Berat
+1709|Danny Pomanto|58|1|Alergi Kulit Ringan
+1710|Fatmawati Rusdi|44|2|Dehidrasi Sedang
+1711|Amran Sulaiman|55|1|Sakit Kepala Ringan
+1712|Taufan Pawe|62|3|Penurunan Kesadaran
+1713|Indah Putri|47|2|Asma Kambuh Sedang
+1714|Adnan Purichta|38|1|Pemeriksaan Tekanan Darah
+1715|Chaidir Syam|46|1|Flu dan Batuk Ringan
+1716|Ilham Arief|57|2|Muntah Hebat
+1717|Aliyah Mustika|53|1|Sakit Tenggorokan
+1718|Azis Qahhar|59|3|Nyeri Dada Kiri Menjalar
+1719|Agus Arifin|64|2|Patah Tulang Tertutup
+1720|Majdah Agus|56|1|Kontrol Luka Jahitan
+1721|Yusuf Kalla|79|3|Sesak Napas Akut
+1722|Mufidah Kalla|77|2|Hipertensi & Pusing Berat
+1723|Aksa Mahmud|75|1|Alergi Kulit Ringan
+1724|Erwin Aksa|48|2|Demam Tinggi 39.5 C
+1725|Sadikin Aksa|46|1|Flu dan Batuk Ringan
+1726|Munafri Arifuddin|49|2|Luka Robek Dalam
+1727|Melinda Aksa|45|1|Sakit Kepala Ringan
+1728|Solihin Kalla|47|1|Nyeri Otot Ringan
+1729|Imelda Kalla|50|2|Nyeri Perut Akut
+1730|Muchlis Kalla|52|3|Pendarahan Hebat
+1731|Asep Sunandar|65|3|Gejala Stroke Mendadak
+1732|Euis Komariah|54|2|Demam Tinggi 39.5 C
+1733|Ujang Rambo|39|1|Flu dan Batuk Ringan
+1734|Neng Geulis|24|1|Kontrol Luka Jahitan
+1735|Kang Dedi|51|2|Hipertensi & Pusing Berat
+1736|Teh Rini|33|1|Alergi Kulit Ringan
+1737|Cecep Gorbacep|42|2|Dehidrasi Sedang
+1738|Tatang Sutarman|68|3|Nyeri Dada Kiri Menjalar
+1739|Yayah Rokayah|47|1|Sakit Kepala Ringan
+1740|Dadang Konelo|35|2|Asma Kambuh Sedang
+1741|Cucu Cahyati|50|1|Pemeriksaan Tekanan Darah
+1742|Entis Sutisna|48|2|Nyeri Perut Akut
+1743|Rizky Febian|26|1|Flu dan Batuk Ringan
+1744|Mahalini Raharja|24|1|Sakit Tenggorokan
+1745|Putri Delina|23|2|Muntah Hebat
+1746|Njan Sutisna|19|1|Alergi Kulit Ringan
+1747|Ferdi Sutisna|14|1|Kontrol Luka Jahitan
+1748|Doel Sumbang|61|3|Sesak Napas Akut
+1749|Darso Hendarso|66|2|Hipertensi & Pusing Berat
+1750|Nining Meida|58|1|Flu dan Batuk Ringan
+1751|Hetty Koes Endang|67|3|Penurunan Kesadaran
+1752|Bob Tutupoly|78|3|Nyeri Dada Kiri Menjalar
+1753|Broery Marantika|70|2|Demam Tinggi 39.5 C
+1754|Emilia Contessa|66|1|Pemeriksaan Tekanan Darah
+1755|Denada Tambunan|45|2|Nyeri Perut Akut
+1756|Camelia Malik|69|1|Alergi Kulit Ringan
+1757|Reynold Panggabean|72|3|Gejala Stroke Mendadak
+1758|Iis Dahlia|52|2|Hipertensi & Pusing Berat
+1759|Salshadilla Juwita|26|1|Flu dan Batuk Ringan
+1760|Devano Danendra|22|1|Sakit Kepala Ringan
+1761|Inul Daratista|45|2|Dehidrasi Sedang
+1762|Adam Suseno|63|1|Kontrol Luka Jahitan
+1763|Dewi Perssik|38|2|Asma Kambuh Sedang
+1764|Nassar Sungkar|36|1|Sakit Tenggorokan
+1765|Soimah Pancawati|43|2|Luka Robek Dalam
+1766|Herwan Prandoko|45|1|Nyeri Otot Ringan
+1767|Lesti Kejora|25|1|Flu dan Batuk Ringan
+1768|Rizky Billar|29|2|Patah Tulang Tertutup
+1769|Happy Asmara|25|1|Alergi Kulit Ringan
+1770|Gilga Sahid|26|1|Sakit Kepala Ringan
+1771|Denny Caknan|30|2|Demam Tinggi 39.5 C
+1772|Bella Bonita|25|1|Pemeriksaan Tekanan Darah
+1773|Ndarboy Genk|31|2|Nyeri Perut Akut
+1774|Guyon Waton|28|1|Flu dan Batuk Ringan
+1775|Woro Widowati|22|1|Kontrol Luka Jahitan
+1776|Yeni Inka|24|2|Muntah Hebat
+1777|Vita Alvia|26|1|Sakit Tenggorokan
+1778|Jihan Audy|20|1|Alergi Kulit Ringan
+1779|Tasya Rosmala|21|1|Flu dan Batuk Ringan
+1780|Via Vallen|33|2|Hipertensi & Pusing Berat
+1781|Chevra Yolandi|36|1|Sakit Kepala Ringan
+1782|Nella Kharisma|29|1|Pemeriksaan Tekanan Darah
+1783|Dory Harsa|31|2|Dehidrasi Sedang
+1784|Didi Kempot|53|3|Nyeri Dada Kiri Menjalar
+1785|Yan Vellia|42|1|Kontrol Luka Jahitan
+1786|Cak Diqin|58|3|Sesak Napas Akut
+1787|Manthous|60|3|Gejala Stroke Mendadak
+1788|Waldjinah|78|2|Hipertensi & Pusing Berat
+1789|Gesang Martohartono|82|3|Penurunan Kesadaran
+1790|Ismail Marzuki Putra|41|1|Flu dan Batuk Ringan
+1791|Wage Rudolf|35|2|Demam Tinggi 39.5 C
+1792|Cornel Simanjuntak|26|1|Nyeri Otot Ringan
+1793|Kusbini|69|3|Nyeri Dada Kiri Menjalar
+1794|Ibu Sud|75|2|Asma Kambuh Sedang
+1795|AT Mahmud|74|1|Pemeriksaan Tekanan Darah
+1796|Pak Kasur|76|2|Dehidrasi Sedang
+1797|Bu Kasur|73|1|Alergi Kulit Ringan
+1798|Papa T Bob|59|3|Pendarahan Hebat
+1799|Kak Seto|72|1|Flu dan Batuk Ringan
+1800|Tino Sidin|68|2|Nyeri Perut Akut
+1801|Gibran Rakabuming|37|1|Flu dan Batuk Ringan
+1802|Selvi Ananda|35|1|Alergi Kulit Ringan
+1803|Kaesang Pangarep|29|2|Demam Tinggi 39.5 C
+1804|Erina Gudono|27|1|Kontrol Luka Jahitan
+1805|Kahiyang Ayu|33|1|Sakit Kepala Ringan
+1806|Bobby Nasution|33|2|Nyeri Perut Akut
+1807|Agus Harimurti|46|2|Luka Robek Dalam
+1808|Annisa Pohan|42|1|Pemeriksaan Tekanan Darah
+1809|Edhie Baskoro|44|1|Sakit Tenggorokan
+1810|Aliya Rajasa|38|2|Dehidrasi Sedang
+1811|Puan Maharani|51|2|Hipertensi & Pusing Berat
+1812|Hapsoro Sukmonohadi|53|1|Flu dan Batuk Ringan
+1813|Prananda Prabowo|54|1|Nyeri Otot Ringan
+1814|Sandiaga Uno|55|2|Asma Kambuh Sedang
+1815|Nur Asia Uno|54|1|Alergi Kulit Ringan
+1816|Erick Thohir|54|3|Nyeri Dada Kiri Menjalar
+1817|Elizabeth Tjandra|52|1|Kontrol Luka Jahitan
+1818|Nadiem Makarim|40|2|Demam Tinggi 39.5 C
+1819|Franka Franklin|41|1|Sakit Kepala Ringan
+1820|Wishnutama|54|2|Muntah Hebat
+1821|Gista Putri|37|1|Flu dan Batuk Ringan
+1822|Bahlil Lahadalia|48|2|Hipertensi & Pusing Berat
+1823|Sri Mulyani|62|3|Sesak Napas Akut
+1824|Tonny Sumartono|64|1|Pemeriksaan Tekanan Darah
+1825|Retno Marsudi|61|2|Dehidrasi Sedang
+1826|Agus Marsudi|63|1|Alergi Kulit Ringan
+1827|Basuki Hadimuljono|69|3|Gejala Stroke Mendadak
+1828|Kartika Nurani|65|1|Flu dan Batuk Ringan
+1829|Budi Karya|67|2|Nyeri Perut Akut
+1830|Endang Sri|64|1|Kontrol Luka Jahitan
+1831|Tito Karnavian|60|2|Patah Tulang Tertutup
+1832|Tri Suswati|58|1|Sakit Tenggorokan
+1833|Mahfud MD|67|3|Penurunan Kesadaran
+1834|Zaizatun Nihayati|65|1|Sakit Kepala Ringan
+1835|Muhaimin Iskandar|58|2|Hipertensi & Pusing Berat
+1836|Rustini Murtadho|54|1|Flu dan Batuk Ringan
+1837|Anies Baswedan|55|2|Demam Tinggi 39.5 C
+1838|Fery Farhati|53|1|Alergi Kulit Ringan
+1839|Ganjar Pranowo|56|2|Asma Kambuh Sedang
+1840|Siti Atikoh|52|1|Pemeriksaan Tekanan Darah
+1841|Alam Ganjar|23|1|Nyeri Otot Ringan
+1842|Didit Hediprasetyo|40|1|Flu dan Batuk Ringan
+1843|Titiek Soeharto|65|3|Nyeri Dada Kiri Menjalar
+1844|Tommy Soeharto|62|2|Luka Robek Dalam
+1845|Tutut Soeharto|75|3|Sesak Napas Akut
+1846|Mamiek Soeharto|60|1|Kontrol Luka Jahitan
+1847|Bambang Trihatmodjo|71|2|Hipertensi & Pusing Berat
+1848|Mayangsari|53|1|Sakit Kepala Ringan
+1849|Sigit Harjojudanto|73|3|Gejala Stroke Mendadak
+1850|Elsye Sigit|70|1|Flu dan Batuk Ringan
+1851|Rina Nose|40|1|Alergi Kulit Ringan
+1852|Josscy Aartsen|42|2|Demam Tinggi 39.5 C
+1853|Sule Sutisna|47|2|Nyeri Perut Akut
+1854|Andre Taulany|50|3|Nyeri Dada Kiri Menjalar
+1855|Erin Taulany|44|1|Pemeriksaan Tekanan Darah
+1856|Desta Mahendra|47|2|Hipertensi & Pusing Berat
+1857|Natasha Rizky|30|1|Flu dan Batuk Ringan
+1858|Vincent Rompies|44|1|Kontrol Luka Jahitan
+1859|Fifi Karamoy|43|1|Sakit Tenggorokan
+1860|Hesti Purwadinata|41|2|Dehidrasi Sedang
+1861|Edo Borne|44|1|Sakit Kepala Ringan
+1862|Enzy Storia|32|1|Alergi Kulit Ringan
+1863|Molen Kasetra|37|2|Muntah Hebat
+1864|Surya Insomnia|37|2|Asma Kambuh Sedang
+1865|Tyara Renata|38|1|Flu dan Batuk Ringan
+1866|Jegel Indra|35|1|Nyeri Otot Ringan
+1867|Sasya Natasha|33|1|Pemeriksaan Tekanan Darah
+1868|Komeng Alfiansyah|54|3|Sesak Napas Akut
+1869|Indra Bekti|46|3|Pendarahan Hebat
+1870|Aldilla Jelita|38|1|Kontrol Luka Jahitan
+1871|Tukul Arwana|61|3|Gejala Stroke Mendadak
+1872|Vega Darwanti|38|1|Flu dan Batuk Ringan
+1873|Peppy Feisal|49|2|Demam Tinggi 39.5 C
+1874|Azis Gagap|50|2|Hipertensi & Pusing Berat
+1875|Nunung Srimulat|61|3|Penurunan Kesadaran
+1876|Parto Patrio|63|2|Nyeri Perut Akut
+1877|Amanda Caesa|21|1|Alergi Kulit Ringan
+1878|Eko Patrio|53|1|Sakit Kepala Ringan
+1879|Viona Rosalina|45|1|Flu dan Batuk Ringan
+1880|Akri Patrio|55|2|Dehidrasi Sedang
+1881|Doyok Sudarmadji|70|3|Nyeri Dada Kiri Menjalar
+1882|Kadir Mubarak|73|2|Hipertensi & Pusing Berat
+1883|Tessy Kabul|76|3|Sesak Napas Akut
+1884|Tarzan Toto|79|2|Asma Kambuh Sedang
+1885|Polo Barata|62|3|Penurunan Kesadaran
+1886|Mamiek Prakoso|53|1|Kontrol Luka Jahitan
+1887|Gogon Margono|58|3|Nyeri Dada Kiri Menjalar
+1888|Jojon Djuhri|66|2|Demam Tinggi 39.5 C
+1889|Cahyono|65|1|Pemeriksaan Tekanan Darah
+1890|Uuk|64|1|Flu dan Batuk Ringan
+1891|Benyamin Sueb|56|3|Gejala Stroke Mendadak
+1892|Mandala Shoji|41|2|Luka Robek Dalam
+1893|Rano Karno|64|2|Hipertensi & Pusing Berat
+1894|Dewi Indriati|62|1|Sakit Tenggorokan
+1895|Mandra Yusuf|59|2|Nyeri Perut Akut
+1896|Omaswati|54|1|Alergi Kulit Ringan
+1897|Mastur|55|1|Flu dan Batuk Ringan
+1898|Suti Karno|58|2|Dehidrasi Sedang
+1899|Cornelia Agatha|51|1|Sakit Kepala Ringan
+1900|Maudy Koesnaedi|49|1|Nyeri Otot Ringan
+1901|Zulkifli Hasan|62|3|Nyeri Dada Kiri Menjalar
+1902|Zita Anjani|34|1|Flu dan Batuk Ringan
+1903|Putri Zulkifli|36|2|Demam Tinggi 39.5 C
+1904|Airlangga Hartarto|62|2|Hipertensi & Pusing Berat
+1905|Yanti K Isfandiary|58|1|Kontrol Luka Jahitan
+1906|Surya Paloh|73|3|Sesak Napas Akut
+1907|Prananda Surya|36|1|Alergi Kulit Ringan
+1908|Ahmad Sahroni|47|2|Patah Tulang Tertutup
+1909|Feby Belinda|42|1|Sakit Kepala Ringan
+1910|Hary Tanoesoedibjo|59|3|Gejala Stroke Mendadak
+1911|Liliana Tanaja|57|1|Pemeriksaan Tekanan Darah
+1912|Angela Tanoesoedibjo|37|2|Nyeri Perut Akut
+1913|Valencia Tanoesoedibjo|31|1|Flu dan Batuk Ringan
+1914|Jessica Tanoesoedibjo|30|1|Sakit Tenggorokan
+1915|Clarissa Tanoesoedibjo|28|2|Dehidrasi Sedang
+1916|Warren Tanoesoedibjo|23|1|Alergi Kulit Ringan
+1917|Chairul Tanjung|62|3|Pendarahan Hebat
+1918|Anita Ratnasari|58|1|Kontrol Luka Jahitan
+1919|Putri Tanjung|28|2|Muntah Hebat
+1920|Guinandra Jatikusumo|32|1|Flu dan Batuk Ringan
+1921|Aburizal Bakrie|77|3|Penurunan Kesadaran
+1922|Tatty Murnitriati|74|2|Hipertensi & Pusing Berat
+1923|Anindya Bakrie|49|1|Sakit Kepala Ringan
+1924|Firdani Saugi|46|1|Nyeri Otot Ringan
+1925|Ardi Bakrie|45|2|Asma Kambuh Sedang
+1926|Nia Ramadhani|34|1|Alergi Kulit Ringan
+1927|Mikhayla Zalindra|12|2|Demam Tinggi 39.5 C
+1928|Mainaka Zanatti|9|1|Flu dan Batuk Ringan
+1929|Magika Zaladrie|7|1|Sakit Tenggorokan
+1930|Ciputra Tjiptra|80|3|Nyeri Dada Kiri Menjalar
+1931|Dianawati Setyo|76|2|Dehidrasi Sedang
+1932|Rina Ciputra|60|1|Pemeriksaan Tekanan Darah
+1933|Candra Ciputra|59|2|Luka Robek Dalam
+1934|Cakra Ciputra|59|1|Kontrol Luka Jahitan
+1935|Junita Ciputra|61|1|Sakit Kepala Ringan
+1936|Mochtar Riady|84|3|Sesak Napas Akut
+1937|James Riady|67|2|Hipertensi & Pusing Berat
+1938|Aileen Hambali|64|1|Flu dan Batuk Ringan
+1939|John Riady|39|2|Nyeri Perut Akut
+1940|Stephanie Riady|37|1|Alergi Kulit Ringan
+1941|Eka Tjipta Widjaja|83|3|Gejala Stroke Mendadak
+1942|Franky Oesman|66|2|Demam Tinggi 39.5 C
+1943|Muktar Widjaja|70|1|Pemeriksaan Tekanan Darah
+1944|Indra Widjaja|72|3|Nyeri Dada Kiri Menjalar
+1945|Sukmawati Widjaja|69|1|Kontrol Luka Jahitan
+1946|Sudono Salim|81|3|Penurunan Kesadaran
+1947|Anthoni Salim|75|2|Hipertensi & Pusing Berat
+1948|Axton Salim|45|1|Flu dan Batuk Ringan
+1949|Alston Salim|37|1|Sakit Kepala Ringan
+1950|Astrid Salim|41|2|Dehidrasi Sedang
+1951|Budi Hartono Djarum|83|3|Sesak Napas Akut
+1952|Michael Hartono|85|3|Nyeri Dada Kiri Menjalar
+1953|Armand Hartono|49|1|Flu dan Batuk Ringan
+1954|Martin Hartono|51|2|Demam Tinggi 39.5 C
+1955|Victor Hartono|52|1|Alergi Kulit Ringan
+1956|Prajogo Pangestu|80|3|Gejala Stroke Mendadak
+1957|Agus Salim Pangestu|52|2|Nyeri Perut Akut
+1958|Barito Putra|38|1|Kontrol Luka Jahitan
+1959|Low Tuck Kwong|76|3|Pendarahan Hebat
+1960|Elaine Low|38|1|Sakit Kepala Ringan
+1961|Tahir Ang|72|2|Hipertensi & Pusing Berat
+1962|Rosy Riady|68|1|Pemeriksaan Tekanan Darah
+1963|Grace Tahir|48|2|Asma Kambuh Sedang
+1964|Jonathan Tahir|37|1|Flu dan Batuk Ringan
+1965|Jane Tahir|45|1|Sakit Tenggorokan
+1966|Victoria Tahir|42|2|Muntah Hebat
+1967|Theodore Rachmat|80|3|Penurunan Kesadaran
+1968|Arif Patrick Rachmat|49|1|Nyeri Otot Ringan
+1969|Christian Ariano|51|2|Patah Tulang Tertutup
+1970|Boy Thohir|57|2|Dehidrasi Sedang
+1971|Edwin Soeryadjaya|75|3|Nyeri Dada Kiri Menjalar
+1972|Joyce Kerr|72|1|Alergi Kulit Ringan
+1973|Michael Soeryadjaya|39|1|Flu dan Batuk Ringan
+1974|Djoko Susanto|74|2|Hipertensi & Pusing Berat
+1975|Feny Djoko|49|1|Kontrol Luka Jahitan
+1976|Budy Djoko|47|2|Demam Tinggi 39.5 C
+1977|Susilo Wonowidjojo|68|3|Sesak Napas Akut
+1978|Melinda Setyo|64|1|Sakit Kepala Ringan
+1979|Peter Sondakh|72|2|Nyeri Perut Akut
+1980|Martua Sitorus|64|1|Pemeriksaan Tekanan Darah
+1981|Rosa Sitorus|60|1|Flu dan Batuk Ringan
+1982|Kusnadi|58|2|Luka Robek Dalam
+1983|Rusdi Kirana|61|3|Gejala Stroke Mendadak
+1984|Lesley Kirana|57|1|Alergi Kulit Ringan
+1985|Daniel Putut|53|2|Asma Kambuh Sedang
+1986|Irwan Hidayat|77|3|Nyeri Dada Kiri Menjalar
+1987|Sofyan Hidayat|75|2|Hipertensi & Pusing Berat
+1988|Johan Hidayat|73|1|Kontrol Luka Jahitan
+1989|Sandra Hidayat|71|1|Sakit Tenggorokan
+1990|David Hidayat|69|2|Dehidrasi Sedang
+1991|Ciliandra Fangiono|48|1|Flu dan Batuk Ringan
+1992|Wirastuty Fangiono|51|2|Demam Tinggi 39.5 C
+1993|Haryanto Adikoesoemo|62|3|Sesak Napas Akut
+1994|Soegiarto Adikoesoemo|85|3|Penurunan Kesadaran
+1995|Eddy Kusnadi|71|2|Nyeri Perut Akut
+1996|Fofo Sariaatmadja|68|1|Sakit Kepala Ringan
+1997|Alvin Sariaatmadja|41|1|Pemeriksaan Tekanan Darah
+1998|Sutanto Hartono|57|2|Muntah Hebat
+1999|Imam Prasodjo|64|1|Nyeri Otot Ringan
+2000|Zulkarnain Akbar|35|3|Pendarahan Hebat
+2001|Rafif|18|1|Flu
+2002|Satria Bintang Pradana|24|3|Sakit Hati
+2003|Budi|19|3|Sesak Napas
+2004|Naruto|20|3|Serangan Jantung
+2005|cia|45|3|sakit
+2006|Fatih Winter|99|3|sakit
+2007|Ryan|99|2|sakit sedang
+2008|Cheva|34|3|Sakit Kaki Copot
